@@ -22,3 +22,8 @@ data
 ``` 
 data.head #akan menunjukkan empat sampai lima baris pertama dari dataset. 
 ```
+
+```
+print(data.describe()) #memahami karakteristik dasar dari data yang Anda miliki
+```
+###
