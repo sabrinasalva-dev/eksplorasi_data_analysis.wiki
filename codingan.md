@@ -119,7 +119,7 @@ data_filled = data.fillna(0) #jika ada data kosong maka diganti dengan nol
 print("DataFrame setelah mengganti nilai null:") #mengeluarkan atau mengeprint data frame yang ada nullnya diisi nilai 0
 print(data_filled) #mengeluarkan output
 ```
-
+##### MENGETAHUI TIPE DATA APA YANG DIGUNAKAN PADA DATA SET
 #### 7. Mengetahui tipe data dari dataset yang sedang diekplorasi untuk mempermudah proses
 
 ```
@@ -132,14 +132,14 @@ print(data.columns) #digunakan untuk menampilkan nama-nama kolom dari DataFrame 
 numeric_data = data.select_dtypes(include=['float64', 'int64']) #Metode ini digunakan untuk memilih kolom berdasarkan tipe data tertentu. #Parameter ini menunjukkan bahwa Anda ingin memilih kolom yang memiliki tipe data float64  dan int64 (bilangan bulat).
 numeric_data
 ```
-
+##### FILTERING DATA (MENGISI BARIS-BARIS DATASET YANG NULL
 #### 8. filter data
 
 ``` 
 filtered_data = data.dropna() #Variabel ini akan menyimpan DataFrame baru yang hanya berisi baris-baris tanpa nilai null.
 print(filtered_data)
 ```
-
+##### MEMBENTUK SEBUAH DATA BOXPLOT
 #### 9. create a box plot
 ```
 #ini kita ambil yang relavan
@@ -170,7 +170,7 @@ plt.title('Boxplot of Anxiety')
 plt.tight_layout() #gunakan untuk mengatur tata letak subplot dalam figure.
 plt.show() #digunakan untuk menampilkan semua plot yang telah Anda buat.
 ```
-
+##### MENGABUNGKAN DATA CORELATIONNYA
 #### 10. correlation
 
 ```
