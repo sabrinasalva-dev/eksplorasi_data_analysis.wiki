@@ -9,7 +9,7 @@ import seaborn as sns #Seaborn adalah library yang dibangun di atas Matplotlib y
 ```
 
 ### IMPORT DATA
-## LOAD DATA
+#### LOAD DATA
 
 ```
 data = pd.read_csv("MentalHealthSurvey new.csv") #memasukkan datanya.
