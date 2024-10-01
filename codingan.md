@@ -16,8 +16,8 @@ data = pd.read_csv("MentalHealthSurvey new.csv") #memasukkan datanya.
 data
 ```
 
-###MENCARI INFORMASI MENDASAR TENTANG DATA SET
-#### 2. basic information about the dataset
+#### MENCARI INFORMASI MENDASAR TENTANG DATA SET
+##### 2. basic information about the dataset
 
 ``` 
 data.head #akan menunjukkan empat sampai lima baris pertama dari dataset. 
@@ -32,8 +32,8 @@ for col in data.columns: #ni adalah loop yang akan iterasi (mengulang) setiap na
     print(col)
 ```
 
-### MENCARI NILAI DUPLIKAT & NILAI UNIK TENTANG DATA SET
-#### cek nilai duplikat, nilai unik
+#### MENCARI NILAI DUPLIKAT & NILAI UNIK TENTANG DATA SET
+##### cek nilai duplikat, nilai unik
 
 ```
 data.dropna(inplace=True) #Metode ini digunakan untuk menghapus baris yang memiliki nilai NaN (Not a Number) atau nilai kosong.
