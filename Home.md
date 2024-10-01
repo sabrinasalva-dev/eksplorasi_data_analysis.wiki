@@ -1,5 +1,6 @@
-# TUGAS EKPLORASI DATA TENT
+# TUGAS EKPLORASI DATA_2
+
 
 ``` 
-df.info()
+
 ```
