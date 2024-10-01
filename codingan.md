@@ -33,9 +33,26 @@ for col in data.columns: #ni adalah loop yang akan iterasi (mengulang) setiap na
 ```
 
 #### MENCARI NILAI DUPLIKAT & NILAI UNIK TENTANG DATA SET
-##### cek nilai duplikat, nilai unik
+##### 3. cek nilai duplikat, nilai unik
 
 ```
 data.dropna(inplace=True) #Metode ini digunakan untuk menghapus baris yang memiliki nilai NaN (Not a Number) atau nilai kosong.
 data
+```
+
+```
+data.drop_duplicates(inplace=True) #Metode ini digunakan untuk menghapus baris yang memiliki nilai yang sama di semua kolom (duplikat)
+```
+
+```
+duplicates = data[data.duplicated()] #sama seperti diatas untuk mengecek data duplicates.
+print(duplicates) #mengeluarlankan apakah ada yang duplikan
+```
+
+#### MENCARI DAN MENGECHECK DATA UNIK 
+##### 4. mengecek data unik
+
+```
+unique_rows = data.drop_duplicates() #mengecek apakah ada data unik dan apakah di data uniq tersebut ada duplikatnya.
+print(unique_rows) #mengeluarkan output
 ```
