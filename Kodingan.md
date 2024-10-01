@@ -1,4 +1,4 @@
-##IMPORT LIBARY
+## IMPORT LIBARY
 
 ```
 import pandas as pd tujuannya perintah dalam bahasa pemrograman Python yang digunakan untuk mengimpor library Pandas
