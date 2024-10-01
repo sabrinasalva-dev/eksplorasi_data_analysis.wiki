@@ -1,8 +1,8 @@
 ## IMPORT LIBRARY
 
 ```
-import pandas as pd #tujuannya perintah dalam bahasa pemrograman Python yang digunakan untuk mengimpor library Pandas
-import numpy as np tujuan 
-import matplotlib.pyplot as plt
-import seaborn as sns 
+import pandas as pd # perintah dalam bahasa pemrograman Python yang digunakan untuk mengimpor library Pandas
+import numpy as np #NumPy adalah library fundamental untuk komputasi ilmiah di Python, yang menyediakan objek array multidimensi yang efisien.
+import matplotlib.pyplot as plt #Matplotlib adalah library untuk membuat grafik 2D yang memungkinkan pengguna untuk memvisualisasikan data dengan berbagai jenis plot, seperti garis, batang, histogram, dan scatter.
+import seaborn as sns #Seaborn adalah library yang dibangun di atas Matplotlib yang menawarkan visualisasi statistik yang lebih menarik dan informatif.
 ```
