@@ -56,3 +56,8 @@ print(duplicates) #mengeluarlankan apakah ada yang duplikan
 unique_rows = data.drop_duplicates() #mengecek apakah ada data unik dan apakah di data uniq tersebut ada duplikatnya.
 print(unique_rows) #mengeluarkan output
 ```
+
+```
+unique_values = data.nunique()
+unique_values
+```
