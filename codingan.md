@@ -90,3 +90,116 @@ for i, var in enumerate(variables): #Loop ini akan iterasi melalui setiap variab
 plt.tight_layout()  #Ini memastikan bahwa subplot tidak saling tumpang tindih dan semuanya terlihat rapi.
 plt.show()  # Show plots
 ```
+```
+#ini adalah daftar nama-nama variabel yang akan dieksplorasi. Variabel ini mencakup baik yang bersifat kategorikal (seperti university dan degree_level) maupun yang bersifat kontinu (seperti cgpa, average_sleep, dan academic_pressure).
+variables = ['university', 'degree_level', 'cgpa', 'sports_engagement', 'average_sleep', 'academic_pressure']
+
+# Print nilai unik untuk setiap variabel
+for var in variables: #Di sini, kita menggunakan loop for untuk iterasi melalui setiap variabel dalam daftar variables. Variabel saat ini dalam iterasi disimpan dalam var.
+    unique_values = data[var].unique() #Metode .unique() dari Pandas digunakan untuk mengambil semua nilai unik yang ada dalam kolom var dari DataFrame data. 
+    print(f'Nilai unik di {var}: {unique_values}') #Menggunakan f-string, kita mencetak nama variabel dan daftar nilai unik yang ditemukan. Ini memberi informasi langsung tentang variasi data untuk setiap kolom.
+
+```
+
+##### MENCARI DAN MEMPERBAIKI NULL VALUES
+#### 5. Menemukan null values
+
+```
+null_counts = data.isnull().sum() #mengecek apakah ada data yang kosong atau null.
+print("Jumlah nilai null per kolom:") #mengeluarkan output hasil null
+print(null_counts) #mengeluarkan output dari hasil diatas
+
+#karena didalam data ini null valuenya gaada atau kosong.
+```
+
+#### 6. replace semua null values
+
+```
+data_filled = data.fillna(0) #jika ada data kosong maka diganti dengan nol
+print("DataFrame setelah mengganti nilai null:") #mengeluarkan atau mengeprint data frame yang ada nullnya diisi nilai 0
+print(data_filled) #mengeluarkan output
+```
+
+#### 7. Mengetahui tipe data dari dataset yang sedang diekplorasi untuk mempermudah proses
+
+```
+print(data.info()) #check tipe data
+```
+```
+print(data.columns) #digunakan untuk menampilkan nama-nama kolom dari DataFrame data
+```
+```
+numeric_data = data.select_dtypes(include=['float64', 'int64']) #Metode ini digunakan untuk memilih kolom berdasarkan tipe data tertentu. #Parameter ini menunjukkan bahwa Anda ingin memilih kolom yang memiliki tipe data float64  dan int64 (bilangan bulat).
+numeric_data
+```
+
+#### 8. filter data
+
+``` 
+filtered_data = data.dropna() #Variabel ini akan menyimpan DataFrame baru yang hanya berisi baris-baris tanpa nilai null.
+print(filtered_data)
+```
+
+#### 9. create a box plot
+```
+#ini kita ambil yang relavan
+
+plt.figure(figsize=(15, 10)) ## Menentukan ukuran figure
+
+# Membuat boxplot untuk kolom 'age'
+plt.subplot(2, 2, 1)  # Baris 2, Kolom 2, Plot ke-1
+sns.boxplot(y=data['age']) #ini adalah fungsi dari Seaborn yang digunakan untuk membuat boxplot
+plt.title('Boxplot of Age')#Ini menambahkan judul pada plot untuk memberikan konteks kepada pembaca mengenai apa yang ditampilkan. Judulnya menyatakan bahwa plot tersebut menunjukkan boxplot untuk variabel age.
+
+# Membuat boxplot untuk kolom 'cgpa'
+plt.subplot(2, 2, 2)  # Baris 2, Kolom 2, Plot ke-2
+sns.boxplot(y=data['cgpa']) 
+plt.title('Boxplot of CGPA')
+
+# Membuat boxplot untuk kolom 'depression'
+plt.subplot(2, 2, 3)  # Baris 2, Kolom 2, Plot ke-3
+sns.boxplot(y=data['depression'])
+plt.title('Boxplot of Depression')
+
+# Membuat boxplot untuk kolom 'anxiety'
+plt.subplot(2, 2, 4)  # Baris 2, Kolom 2, Plot ke-4
+sns.boxplot(y=data['anxiety'])
+plt.title('Boxplot of Anxiety')
+
+# Menampilkan plot
+plt.tight_layout() #gunakan untuk mengatur tata letak subplot dalam figure.
+plt.show() #digunakan untuk menampilkan semua plot yang telah Anda buat.
+```
+
+#### 10. correlation
+
+```
+# Mengambil hanya kolom numerik untuk perhitungan korelasi
+numeric_data = data.select_dtypes(include=['float64', 'int64'])
+
+# Menghitung matriks korelasi
+correlation_matrix = numeric_data.corr()
+
+# Mengatur gaya visualisasi
+plt.figure(figsize=(14, 10))  # Ukuran gambar yang lebih besar untuk keterbacaan
+
+# Membuat heatmap
+sns.heatmap(
+    correlation_matrix,
+    annot=True,             # Menampilkan nilai korelasi
+    fmt='.2f',              # Format dua angka desimal
+    cmap='coolwarm',        # Palet warna
+    center=0,               # Mengatur pusat warna pada 0
+    square=True,            # Sel berbentuk persegi
+    linewidths=0.5,        # Menambahkan garis batas antar sel
+    linecolor='black',      # Warna garis batas
+    cbar_kws={"shrink": .8}  # Mengatur ukuran color bar
+)
+
+# Set judul dan label
+plt.title('Correlation Matrix', fontsize=20, fontweight='bold', pad=20)  # Judul yang lebih besar dan dengan padding
+plt.xticks(rotation=45, ha='right', fontsize=12)  # Memutar label sumbu X
+plt.yticks(rotation=0, fontsize=12)                # Memutar label sumbu Y
+plt.tight_layout(pad=2)                             # Menyediakan padding untuk layout
+plt.show()                                          # Menampilkan plot
+```
