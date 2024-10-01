@@ -1,4 +1,5 @@
 ## IMPORT LIBRARY
+### IMPORT DATA 
 
 ```
 import pandas as pd # perintah dalam bahasa pemrograman Python yang digunakan untuk mengimpor library Pandas
