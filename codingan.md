@@ -26,4 +26,16 @@ data.head #akan menunjukkan empat sampai lima baris pertama dari dataset.
 ```
 print(data.describe()) #memahami karakteristik dasar dari data yang Anda miliki
 ```
-###
+
+```
+for col in data.columns: #ni adalah loop yang akan iterasi (mengulang) setiap nama kolom satu per satu. # Ini mengakses atribut columns dari DataFrame data, yang berisi daftar nama kolom dalam bentuk objek Index
+    print(col)
+```
+
+###MENCARI NILAI DUPLIKAT & NILAI UNIK TENTANG DATA SET
+####cek nilai duplikat, nilai unik
+
+```
+data.dropna(inplace=True) #Metode ini digunakan untuk menghapus baris yang memiliki nilai NaN (Not a Number) atau nilai kosong.
+data
+```
