@@ -47,7 +47,8 @@ for col in data.columns: #ni adalah loop yang akan iterasi (mengulang) setiap na
 data.dropna(inplace=True) #Metode ini digunakan untuk menghapus baris yang memiliki nilai NaN (Not a Number) atau nilai kosong.
 data
 ```
-<img width="403" alt="Screenshot 2024-10-02 at 4 00 26 AM" src="https://github.com/user-attachments/assets/af36032a-be8a-4924-b85a-ff336de58b60">
+<img width="1032" alt="Screenshot 2024-10-02 at 4 02 54 AM" src="https://github.com/user-attachments/assets/d7304419-9143-4690-afa0-aee5ccd4fa28">
+
 
 ```
 data.drop_duplicates(inplace=True) #Metode ini digunakan untuk menghapus baris yang memiliki nilai yang sama di semua kolom (duplikat)
