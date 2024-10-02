@@ -101,10 +101,6 @@ for i, var in enumerate(variables): #Loop ini akan iterasi melalui setiap variab
 
 plt.tight_layout()  #Ini memastikan bahwa subplot tidak saling tumpang tindih dan semuanya terlihat rapi.
 plt.show()  # Show plots
-```
-<img width="1042" alt="Screenshot 2024-10-02 at 5 44 45 AM" src="https://github.com/user-attachments/assets/c49387be-8245-45b7-94c4-94861937b875">
-
-```
 #ini adalah daftar nama-nama variabel yang akan dieksplorasi. Variabel ini mencakup baik yang bersifat kategorikal (seperti university dan degree_level) maupun yang bersifat kontinu (seperti cgpa, average_sleep, dan academic_pressure).
 variables = ['university', 'degree_level', 'cgpa', 'sports_engagement', 'average_sleep', 'academic_pressure']
 
@@ -114,6 +110,32 @@ for var in variables: #Di sini, kita menggunakan loop for untuk iterasi melalui 
     print(f'Nilai unik di {var}: {unique_values}') #Menggunakan f-string, kita mencetak nama variabel dan daftar nilai unik yang ditemukan. Ini memberi informasi langsung tentang variasi data untuk setiap kolom.
 
 ```
+<img width="1042" alt="Screenshot 2024-10-02 at 5 44 45 AM" src="https://github.com/user-attachments/assets/c49387be-8245-45b7-94c4-94861937b875">
+#### HISTOGRAM DUA DIMENSI
+Mengapa saya mengambil gender dan anxiety, karena saya ingin mengetahui kecemasan antara gender cook dan cewek, mana yang mentalnya bengalami kecemasan berlebihan.
+```
+if 'gender' in data.columns and 'anxiety' in data.columns: #Baris ini memeriksa apakah kolom gender dan anxiety ada dalam DataFrame data. Jika keduanya ada, maka kode di dalam blok if akan dijalankan.
+    # Mengonversi 'gender' menjadi numerik
+    data['gender_numeric'] = data['gender'].astype('category').cat.codes #Kolom gender, yang biasanya berupa teks (misalnya "Male" dan "Female"), diubah menjadi format numerik menggunakan metode .astype('category')
+
+    # Menghapus nilai NaN
+    x = data['gender_numeric'].dropna() #Baris ini menghapus nilai kosong (NaN) dari kolom gender_numeric dan anxiety. 
+    y = data['anxiety'].dropna()
+
+    # Membuat histogram dua dimensi
+    plt.figure(figsize=(10, 6)) #Mempersiapkan figure untuk plot dengan ukuran 10x6 inci. Ini menentukan ukuran visualisasi yang akan ditampilkan.
+    plt.hist2d(x, y, bins=(2, 20), cmap='Blues')  # Jumlah bin untuk gender dan anxiety
+    plt.colorbar(label='Frekuensi') #Fungsi ini menambahkan color bar di samping histogram, yang menunjukkan seberapa banyak frekuensi untuk setiap kombinasi bin.
+    plt.title('Histogram Dua Dimensi: Gender vs. Anxiety', fontsize=16) #Menetapkan judul untuk histogram dengan ukuran font 16. Judul ini menjelaskan isi plot.
+    plt.xlabel('Gender (0=Female, 1=Male)', fontsize=14)  # Menampilkan label yang lebih informatif
+    plt.ylabel('Anxiety', fontsize=14) #Memberikan label untuk sumbu x dan y dengan ukuran font 14. Label pada sumbu x menjelaskan bahwa nilai 0 mewakili perempuan dan 1 mewakili laki-laki.
+    plt.grid(False) #Menghilangkan garis grid di latar belakang untuk tampilan yang lebih bersih.
+
+    plt.show() #Fungsi ini menampilkan histogram yang telah dibuat. Jika tidak ada perintah ini, plot tidak akan muncul.
+else:
+    print("Kolom tidak ditemukan.")
+```
+<img width="562" alt="Screenshot 2024-10-02 at 9 10 19 AM" src="https://github.com/user-attachments/assets/451da7fa-aed4-4e7e-b6d0-ff564f602644">
 
 ##### MENCARI DAN MEMPERBAIKI NULL VALUES
 #### 5. Menemukan null values
@@ -198,6 +220,52 @@ plt.tight_layout() #gunakan untuk mengatur tata letak subplot dalam figure.
 plt.show() #digunakan untuk menampilkan semua plot yang telah Anda buat.
 ```
 <img width="1048" alt="Screenshot 2024-10-02 at 8 20 44 AM" src="https://github.com/user-attachments/assets/e16ff1c4-f0a7-458b-9879-bb025443f1e1">
+
+```
+data_cleaned = data[['anxiety', 'isolation', 'cgpa', 'academic_pressure', 'study_satisfaction', 'average_sleep']].dropna() # Baris ini memilih kolom yang relevan dari DataFrame data, yaitu anxiety, isolation, cgpa, academic_pressure, study_satisfaction, dan average_sleep.
+
+# Menyiapkan figure untuk 4 scatter plot
+plt.figure(figsize=(14, 10)) #Mempersiapkan figure dengan ukuran 14x10 inci, yang akan menjadi tempat untuk menampilkan scatter plot.
+
+
+# Scatter plot 1: Anxiety vs. Isolation
+plt.subplot(2, 2, 1) #mengatur layout untuk 4 plot dalam 2 baris dan 2 kolom, dan memilih subplot pertama.
+plt.scatter(data_cleaned['anxiety'], data_cleaned['isolation'], alpha=0.7, color='blue', edgecolors='k') #membuat plot dengan anxiety pada sumbu x dan isolation pada sumbu y. 
+plt.title('Scatter Plot: Anxiety vs. Isolation') #Menambahkan judul, label sumbu x dan y, serta mengaktifkan grid untuk memudahkan pembacaan.
+plt.xlabel('Anxiety')
+plt.ylabel('Isolation')
+plt.grid(True)
+
+# Scatter plot 2: CGPA vs. Academic Pressure
+plt.subplot(2, 2, 2) #Mengatur subplot kedua untuk plot kedua.
+plt.scatter(data_cleaned['cgpa'], data_cleaned['academic_pressure'], alpha=0.7, color='green', edgecolors='k') #Menampilkan hubungan antara cgpa dan academic_pressure.
+plt.title('Scatter Plot: CGPA vs. Academic Pressure')
+plt.xlabel('CGPA')
+plt.ylabel('Academic Pressure')
+plt.grid(True)
+
+# Scatter plot 3: Study Satisfaction vs. Average Sleep
+plt.subplot(2, 2, 3) #Mengatur subplot ketiga.
+plt.scatter(data_cleaned['study_satisfaction'], data_cleaned['average_sleep'], alpha=0.7, color='orange', edgecolors='k')
+plt.title('Scatter Plot: Study Satisfaction vs. Average Sleep')
+plt.xlabel('Study Satisfaction')
+plt.ylabel('Average Sleep')
+plt.grid(True)
+
+# Scatter plot 4: CGPA vs. Anxiety
+plt.subplot(2, 2, 4)
+plt.scatter(data_cleaned['cgpa'], data_cleaned['anxiety'], alpha=0.7, color='purple', edgecolors='k')
+plt.title('Scatter Plot: CGPA vs. Anxiety')
+plt.xlabel('CGPA')
+plt.ylabel('Anxiety')
+plt.grid(True)
+
+# Menampilkan semua scatter plot
+plt.tight_layout()
+plt.show()
+```
+
+<img width="964" alt="Screenshot 2024-10-02 at 9 11 19 AM" src="https://github.com/user-attachments/assets/36d728c6-ee59-4865-bf0f-ce007aed4ec9">
 
 ##### MENGABUNGKAN DATA CORELATIONNYA
 #### 10. correlation
