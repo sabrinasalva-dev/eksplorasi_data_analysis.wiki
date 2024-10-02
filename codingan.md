@@ -15,6 +15,7 @@ import seaborn as sns #Seaborn adalah library yang dibangun di atas Matplotlib y
 data = pd.read_csv("MentalHealthSurvey new.csv") #memasukkan datanya.
 data
 ```
+<img width="1604" alt="Screenshot 2024-10-02 at 4 09 57 AM" src="https://github.com/user-attachments/assets/3aee5ae6-3766-4a68-a9c5-ad4b0e627055">
 
 
 #### MENCARI INFORMASI MENDASAR TENTANG DATA SET
