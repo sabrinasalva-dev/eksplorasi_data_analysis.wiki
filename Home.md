@@ -12,4 +12,3 @@ Tugas ini bertujuan untuk:
 
 sebagai contoh saya mengambil data ini adalah data dari kaggle yang judulnya MentalHealthSurvey new.csv. alasan saya mengapa amibl data ini karena data ini bersih, dan datannya tinggal dikembangkan.
 
-
