@@ -70,7 +70,7 @@ Teknik EDA (Exploratory Data Analysis) dalam Python meliputi:
    Mencatat wawasan penting, pola, dan anomali yang ditemukan selama proses EDA.
 10.Persiapan untuk Modeling
    Menggunakan hasil dari EDA untuk mempersiapkan dataset sebelum masuk ke tahap modeling atau analisis lanjutan.
-
+```
 
 #### sebagai contoh saya mengambil data ini adalah data dari kaggle yang judulnya MentalHealthSurvey new.csv. alasan saya mengapa amibl data ini karena data ini bersih, dan datannya tinggal dikembangkan. berikut adalah contohnya: (slide 2)
 
