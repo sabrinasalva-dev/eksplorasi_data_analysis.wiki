@@ -30,7 +30,7 @@ data.head #akan menunjukkan empat sampai lima baris pertama dari dataset.
 ```
 print(data.describe()) #memahami karakteristik dasar dari data yang Anda miliki
 ```
-<img width="557" alt="Screenshot 2024-10-02 at 3 58 22 AM" src="https://github.com/user-attachments/assets/33259f70-cfff-43ff-bab0-fdabe845a0d7">
+<img width="403" alt="Screenshot 2024-10-02 at 4 00 26 AM" src="https://github.com/user-attachments/assets/e8f09ac1-1904-4746-b638-cfd3089a4126">
 
 
 ```
