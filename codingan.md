@@ -111,9 +111,11 @@ for var in variables: #Di sini, kita menggunakan loop for untuk iterasi melalui 
 
 ```
 <img width="1042" alt="Screenshot 2024-10-02 at 5 44 45 AM" src="https://github.com/user-attachments/assets/c49387be-8245-45b7-94c4-94861937b875">
+
 #### HISTOGRAM DUA DIMENSI
 Mengapa saya mengambil gender dan anxiety, karena saya ingin mengetahui kecemasan antara gender cook dan cewek, mana yang mentalnya bengalami kecemasan berlebihan.
 ```
+
 if 'gender' in data.columns and 'anxiety' in data.columns: #Baris ini memeriksa apakah kolom gender dan anxiety ada dalam DataFrame data. Jika keduanya ada, maka kode di dalam blok if akan dijalankan.
     # Mengonversi 'gender' menjadi numerik
     data['gender_numeric'] = data['gender'].astype('category').cat.codes #Kolom gender, yang biasanya berupa teks (misalnya "Male" dan "Female"), diubah menjadi format numerik menggunakan metode .astype('category')
@@ -135,6 +137,7 @@ if 'gender' in data.columns and 'anxiety' in data.columns: #Baris ini memeriksa 
 else:
     print("Kolom tidak ditemukan.")
 ```
+
 <img width="562" alt="Screenshot 2024-10-02 at 9 10 19 AM" src="https://github.com/user-attachments/assets/451da7fa-aed4-4e7e-b6d0-ff564f602644">
 
 ##### MENCARI DAN MEMPERBAIKI NULL VALUES
@@ -147,6 +150,7 @@ print(null_counts) #mengeluarkan output dari hasil diatas
 
 #karena didalam data ini null valuenya gaada atau kosong.
 ```
+
 <img width="206" alt="Screenshot 2024-10-02 at 8 15 00 AM" src="https://github.com/user-attachments/assets/762742a6-c1c9-4732-be4a-75c40b263d06">
 
 #### 6. replace semua null values
