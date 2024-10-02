@@ -4,8 +4,8 @@ Exploratory Data Analysis (EDA) adalah pendekatan/filosofi untuk analisis data y
 
 ## EDA(Exploratory Data Analysis) bertujuan untuk:
 1. membantu dalam memahami struktur dan karakteristik data. 
-2. termasuk distribusi, pola, dan hubungan antar variabel,Memungkinkan pendeteksian outlier atau data yang tidak biasa yang bisa    memengaruhi analisis lebih lanjut.
-3. Menyediakan informasi awal yang berguna untuk membuat keputusan dan merumuskan hipotesis sebelum melanjutkan ke analisis yang lebih       mendalam.
+2. termasuk distribusi, pola, dan hubungan antar variabel,Memungkinkan pendeteksian outlier atau data yang tidak biasa yang bisa       memengaruhi analisis lebih lanjut.
+3. Menyediakan informasi awal yang berguna untuk membuat keputusan dan merumuskan hipotesis sebelum melanjutkan ke analisis yang lebih             mendalam.
 4. Membantu dalam membuat visualisasi yang jelas dan informatif, sehingga memudahkan pemahaman data oleh pemangku kepentingan.
 5. Menunjukkan langkah-langkah pembersihan dan transformasi data yang diperlukan sebelum analisis lebih lanjut.
 6. Memberikan wawasan yang dapat digunakan untuk membangun model prediktif yang lebih efektif.
@@ -42,6 +42,34 @@ Teknik EDA (Exploratory Data Analysis) dalam Python meliputi:
 3. Analisis Korelasi: Menggunakan heatmap untuk melihat hubungan antara variabel.
 4. Missing Values: Mengidentifikasi dan menangani nilai yang hilang dalam dataset.
 ```
+## PROSES PEMBUATAN EDA
+```
+
+1. Pengumpulan Data
+   Mengumpulkan dataset dari berbagai sumber, seperti database, API, atau file CSV.
+2. Pemahaman Data Awal
+   Membaca deskripsi dataset untuk memahami konteks. Menggunakan fungsi seperti head(), info(), dan describe() untuk mendapatkan       gambaran awal.
+3. Data Cleaning
+   Menangani Missing Values: Mengidentifikasi dan mengisi atau menghapus nilai yang hilang. Memperbaiki Typo: Memastikan konsistensi dalam       penulisan data (misalnya, nama kategori).Menghapus Duplikasi: Memeriksa dan menghapus data yang duplikat.
+4. Analisis Deskriptif
+   Menghitung statistik dasar (mean, median, modus, varians) untuk memahami distribusi data.
+5. Visualisasi Data
+   Membuat visualisasi untuk memahami distribusi dan hubungan antar variabel, seperti:
+   * Histogram
+   * Box plot
+   *Scatter plot
+   *Heatmap
+6. Analisis Korelasi
+   Menggunakan matriks korelasi untuk mengeksplorasi hubungan antara variabel.
+7. Identifikasi Outlier
+   Menggunakan visualisasi seperti box plot untuk menemukan nilai ekstrim dalam data.
+8. Feature Engineering
+   Menghasilkan fitur baru yang dapat meningkatkan performa model.
+9. Dokumentasi Temuan
+   Mencatat wawasan penting, pola, dan anomali yang ditemukan selama proses EDA.
+10.Persiapan untuk Modeling
+   Menggunakan hasil dari EDA untuk mempersiapkan dataset sebelum masuk ke tahap modeling atau analisis lanjutan.
+
 
 #### sebagai contoh saya mengambil data ini adalah data dari kaggle yang judulnya MentalHealthSurvey new.csv. alasan saya mengapa amibl data ini karena data ini bersih, dan datannya tinggal dikembangkan. berikut adalah contohnya: (slide 2)
 
