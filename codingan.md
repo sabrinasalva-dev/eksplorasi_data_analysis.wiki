@@ -37,7 +37,8 @@ print(data.describe()) #memahami karakteristik dasar dari data yang Anda miliki
 for col in data.columns: #ni adalah loop yang akan iterasi (mengulang) setiap nama kolom satu per satu. # Ini mengakses atribut columns dari DataFrame data, yang berisi daftar nama kolom dalam bentuk objek Index
     print(col)
 ```
-<img width="403" alt="Screenshot 2024-10-02 at 4 00 26 AM" src="https://github.com/user-attachments/assets/81a7591c-4185-48d4-95aa-78092920a39d">
+<img width="196" alt="Screenshot 2024-10-02 at 4 08 07 AM" src="https://github.com/user-attachments/assets/9d89157c-eba3-45cd-abf8-43a7fe29660b">
+
 
 #### MENCARI NILAI DUPLIKAT & NILAI UNIK TENTANG DATA SET
 ##### 3. cek nilai duplikat, nilai unik
