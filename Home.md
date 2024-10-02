@@ -11,11 +11,11 @@ Exploratory Data Analysis (EDA) adalah pendekatan/filosofi untuk analisis data y
 6. Memberikan wawasan yang dapat digunakan untuk membangun model prediktif yang lebih efektif.
 
 ## tools yang seeing digunakan di EDA(Exploratory Data Analysis):
-````
+```
 ###pandas Untuk manipulasi dan analisis data.
 <img width="1598" alt="Screenshot 2024-10-02 at 9 42 34 AM" src="https://github.com/user-attachments/assets/53a38718-8790-4040-b063-eb6b349a5420">
 ```
-````
+```
 ### NumPy Untuk komputasi numerik dan pengolahan array.
 <img width="630" alt="Screenshot 2024-10-02 at 9 47 58 AM" src="https://github.com/user-attachments/assets/8328a9f2-5e73-47d7-a1b2-35aed801884b">
 ```
@@ -40,5 +40,5 @@ Teknik EDA (Exploratory Data Analysis) dalam Python meliputi:
 4. Missing Values: Mengidentifikasi dan menangani nilai yang hilang dalam dataset.
 ```
 
-####sebagai contoh saya mengambil data ini adalah data dari kaggle yang judulnya MentalHealthSurvey new.csv. alasan saya mengapa amibl data ini karena data ini bersih, dan datannya tinggal dikembangkan. berikut adalah contohnya: (slide 2)
+#### sebagai contoh saya mengambil data ini adalah data dari kaggle yang judulnya MentalHealthSurvey new.csv. alasan saya mengapa amibl data ini karena data ini bersih, dan datannya tinggal dikembangkan. berikut adalah contohnya: (slide 2)
 
