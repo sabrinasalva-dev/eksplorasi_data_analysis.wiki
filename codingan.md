@@ -16,12 +16,15 @@ data = pd.read_csv("MentalHealthSurvey new.csv") #memasukkan datanya.
 data
 ```
 
+
 #### MENCARI INFORMASI MENDASAR TENTANG DATA SET
 ##### 2. basic information about the dataset
 
 ``` 
 data.head #akan menunjukkan empat sampai lima baris pertama dari dataset. 
 ```
+
+<img width="1604" alt="Screenshot 2024-10-02 at 3 22 21 AM" src="https://github.com/user-attachments/assets/cc46ce1f-964f-4885-8b9d-59be32d608ae">
 
 ```
 print(data.describe()) #memahami karakteristik dasar dari data yang Anda miliki
