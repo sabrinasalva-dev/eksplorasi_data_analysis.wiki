@@ -29,13 +29,14 @@ data.head #akan menunjukkan empat sampai lima baris pertama dari dataset.
 ```
 print(data.describe()) #memahami karakteristik dasar dari data yang Anda miliki
 ```
-<img width="1604" alt="Screenshot 2024-10-02 at 3 22 21 AM" src="https://github.com/user-attachments/assets/16dd8702-9faa-40fc-9c8a-095657bf8e89">
+<img width="557" alt="Screenshot 2024-10-02 at 3 58 22 AM" src="https://github.com/user-attachments/assets/33259f70-cfff-43ff-bab0-fdabe845a0d7">
 
 
 ```
 for col in data.columns: #ni adalah loop yang akan iterasi (mengulang) setiap nama kolom satu per satu. # Ini mengakses atribut columns dari DataFrame data, yang berisi daftar nama kolom dalam bentuk objek Index
     print(col)
 ```
+<img width="403" alt="Screenshot 2024-10-02 at 4 00 26 AM" src="https://github.com/user-attachments/assets/81a7591c-4185-48d4-95aa-78092920a39d">
 
 #### MENCARI NILAI DUPLIKAT & NILAI UNIK TENTANG DATA SET
 ##### 3. cek nilai duplikat, nilai unik
