@@ -73,7 +73,7 @@ print(unique_rows) #mengeluarkan output
 unique_values = data.nunique() #digunakan untuk menghitung jumlah nilai unik dalam setiap kolom dari DataFrame data.
 unique_values
 ```
-<img width="486" alt="Screenshot 2024-10-02 at 4 06 57 AM" src="https://github.com/user-attachments/assets/cdbb395d-549d-4844-a5d5-7b97ec784955">
+<img width="186" alt="Screenshot 2024-10-02 at 5 42 15 AM" src="https://github.com/user-attachments/assets/2e6134a2-8234-4c92-a9ad-b5fdee99e4fd">
 
 #### VISUALISASI NILAI UNIK YANG DIHASILKAN 
 ##### 5. visualisasi jumlah unik
