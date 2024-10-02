@@ -125,6 +125,7 @@ print(null_counts) #mengeluarkan output dari hasil diatas
 
 #karena didalam data ini null valuenya gaada atau kosong.
 ```
+<img width="206" alt="Screenshot 2024-10-02 at 8 15 00 AM" src="https://github.com/user-attachments/assets/762742a6-c1c9-4732-be4a-75c40b263d06">
 
 #### 6. replace semua null values
 
@@ -133,19 +134,27 @@ data_filled = data.fillna(0) #jika ada data kosong maka diganti dengan nol
 print("DataFrame setelah mengganti nilai null:") #mengeluarkan atau mengeprint data frame yang ada nullnya diisi nilai 0
 print(data_filled) #mengeluarkan output
 ```
+<img width="429" alt="Screenshot 2024-10-02 at 8 16 14 AM" src="https://github.com/user-attachments/assets/8a1f0919-bbcf-4363-9c99-5727ea9e978a">
+
 ##### MENGETAHUI TIPE DATA APA YANG DIGUNAKAN PADA DATA SET
 #### 7. Mengetahui tipe data dari dataset yang sedang diekplorasi untuk mempermudah proses
 
 ```
 print(data.info()) #check tipe data
 ```
+<img width="429" alt="Screenshot 2024-10-02 at 8 16 14 AM" src="https://github.com/user-attachments/assets/f8aa4e6e-fb86-492c-b3c0-372d68442599">
+
 ```
 print(data.columns) #digunakan untuk menampilkan nama-nama kolom dari DataFrame data
 ```
+<img width="451" alt="Screenshot 2024-10-02 at 8 17 24 AM" src="https://github.com/user-attachments/assets/10c58a1a-25fe-466b-b43c-043db110b732">
+
 ```
 numeric_data = data.select_dtypes(include=['float64', 'int64']) #Metode ini digunakan untuk memilih kolom berdasarkan tipe data tertentu. #Parameter ini menunjukkan bahwa Anda ingin memilih kolom yang memiliki tipe data float64  dan int64 (bilangan bulat).
 numeric_data
 ```
+<img width="765" alt="Screenshot 2024-10-02 at 8 18 11 AM" src="https://github.com/user-attachments/assets/8bb73ab6-96e6-46f8-9954-f219069d586b">
+
 ##### FILTERING DATA (MENGISI BARIS-BARIS DATASET YANG NULL
 #### 8. filter data
 
@@ -153,7 +162,11 @@ numeric_data
 filtered_data = data.dropna() #Variabel ini akan menyimpan DataFrame baru yang hanya berisi baris-baris tanpa nilai null.
 print(filtered_data)
 ```
-##### MEMBENTUK SEBUAH DATA BOXPLOT
+<img width="433" alt="Screenshot 2024-10-02 at 8 19 30 AM" src="https://github.com/user-attachments/assets/79038bc6-351e-4609-93a4-429f48319ff9">
+
+##### MEMBENTUK SEBUAH DATA BOXPLOT.
+Variabel ini mencakup kategori dan metrik yang berbeda.
+
 #### 9. create a box plot
 ```
 #ini kita ambil yang relavan
@@ -184,6 +197,8 @@ plt.title('Boxplot of Anxiety')
 plt.tight_layout() #gunakan untuk mengatur tata letak subplot dalam figure.
 plt.show() #digunakan untuk menampilkan semua plot yang telah Anda buat.
 ```
+<img width="1048" alt="Screenshot 2024-10-02 at 8 20 44 AM" src="https://github.com/user-attachments/assets/e16ff1c4-f0a7-458b-9879-bb025443f1e1">
+
 ##### MENGABUNGKAN DATA CORELATIONNYA
 #### 10. correlation
 
@@ -217,3 +232,4 @@ plt.yticks(rotation=0, fontsize=12)                # Memutar label sumbu Y
 plt.tight_layout(pad=2)                             # Menyediakan padding untuk layout
 plt.show()                                          # Menampilkan plot
 ```
+<img width="843" alt="Screenshot 2024-10-02 at 8 23 05 AM" src="https://github.com/user-attachments/assets/8cc02130-4697-4b68-95b2-c98f38947592">
