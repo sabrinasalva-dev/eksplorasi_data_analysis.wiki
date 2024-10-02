@@ -45,6 +45,7 @@ for col in data.columns: #ni adalah loop yang akan iterasi (mengulang) setiap na
 data.dropna(inplace=True) #Metode ini digunakan untuk menghapus baris yang memiliki nilai NaN (Not a Number) atau nilai kosong.
 data
 ```
+<img width="403" alt="Screenshot 2024-10-02 at 4 00 26 AM" src="https://github.com/user-attachments/assets/af36032a-be8a-4924-b85a-ff336de58b60">
 
 ```
 data.drop_duplicates(inplace=True) #Metode ini digunakan untuk menghapus baris yang memiliki nilai yang sama di semua kolom (duplikat)
@@ -54,6 +55,7 @@ data.drop_duplicates(inplace=True) #Metode ini digunakan untuk menghapus baris y
 duplicates = data[data.duplicated()] #sama seperti diatas untuk mengecek data duplicates.
 print(duplicates) #mengeluarlankan apakah ada yang duplikan
 ```
+<img width="1612" alt="Screenshot 2024-10-02 at 4 05 45 AM" src="https://github.com/user-attachments/assets/e983cbd3-cf0a-430b-8ee8-b780749cd382">
 
 #### MENCARI DAN MENGECHECK DATA UNIK 
 ##### 4. mengecek data unik
@@ -62,11 +64,13 @@ print(duplicates) #mengeluarlankan apakah ada yang duplikan
 unique_rows = data.drop_duplicates() #mengecek apakah ada data unik dan apakah di data uniq tersebut ada duplikatnya.
 print(unique_rows) #mengeluarkan output
 ```
+<img width="486" alt="Screenshot 2024-10-02 at 4 06 57 AM" src="https://github.com/user-attachments/assets/8776b8fd-ce9a-4182-b9a2-fab001e29e83">
 
 ```
 unique_values = data.nunique() #digunakan untuk menghitung jumlah nilai unik dalam setiap kolom dari DataFrame data.
 unique_values
 ```
+<img width="486" alt="Screenshot 2024-10-02 at 4 06 57 AM" src="https://github.com/user-attachments/assets/cdbb395d-549d-4844-a5d5-7b97ec784955">
 
 #### VISUALISASI NILAI UNIK YANG DIHASILKAN 
 ##### 5. visualisasi jumlah unik
