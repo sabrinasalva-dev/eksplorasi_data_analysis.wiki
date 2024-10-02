@@ -60,8 +60,7 @@ print(duplicates) #mengeluarlankan apakah ada yang duplikan
 ```
 <img width="1612" alt="Screenshot 2024-10-02 at 4 05 45 AM" src="https://github.com/user-attachments/assets/e983cbd3-cf0a-430b-8ee8-b780749cd382">
 
-#### MENCARI DAN MENGECHECK DATA UNIK 
-##### 4. mengecek data unik
+##### mengecek data unik
 
 ```
 unique_rows = data.drop_duplicates() #mengecek apakah ada data unik dan apakah di data uniq tersebut ada duplikatnya.
@@ -76,7 +75,7 @@ unique_values
 <img width="186" alt="Screenshot 2024-10-02 at 5 42 15 AM" src="https://github.com/user-attachments/assets/2e6134a2-8234-4c92-a9ad-b5fdee99e4fd">
 
 #### VISUALISASI NILAI UNIK YANG DIHASILKAN 
-##### 5. visualisasi jumlah unik
+##### 4. visualisasi jumlah unik
 ini diambil dari beberapa data yang ada karena data tersebut variabel yang ingin kita visualisasikan. Variabel ini mencakup kategori dan metrik yang berbeda.
 
 ```
