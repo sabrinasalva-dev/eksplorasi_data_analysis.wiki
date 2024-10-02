@@ -103,6 +103,8 @@ for i, var in enumerate(variables): #Loop ini akan iterasi melalui setiap variab
 plt.tight_layout()  #Ini memastikan bahwa subplot tidak saling tumpang tindih dan semuanya terlihat rapi.
 plt.show()  # Show plots
 ```
+<img width="1042" alt="Screenshot 2024-10-02 at 5 44 45 AM" src="https://github.com/user-attachments/assets/c49387be-8245-45b7-94c4-94861937b875">
+
 ```
 #ini adalah daftar nama-nama variabel yang akan dieksplorasi. Variabel ini mencakup baik yang bersifat kategorikal (seperti university dan degree_level) maupun yang bersifat kontinu (seperti cgpa, average_sleep, dan academic_pressure).
 variables = ['university', 'degree_level', 'cgpa', 'sports_engagement', 'average_sleep', 'academic_pressure']
