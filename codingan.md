@@ -24,8 +24,8 @@ data
 ``` 
 data.head #akan menunjukkan empat sampai lima baris pertama dari dataset. 
 ```
+<img width="555" alt="Screenshot 2024-10-02 at 4 12 08 AM" src="https://github.com/user-attachments/assets/96bf737c-28a7-4ad4-9005-73f9f04dbe25">
 
-<img width="1604" alt="Screenshot 2024-10-02 at 3 22 21 AM" src="https://github.com/user-attachments/assets/cc46ce1f-964f-4885-8b9d-59be32d608ae">
 
 ```
 print(data.describe()) #memahami karakteristik dasar dari data yang Anda miliki
